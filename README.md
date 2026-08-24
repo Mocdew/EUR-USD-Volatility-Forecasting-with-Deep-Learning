@@ -63,13 +63,6 @@ fx-volatility-forecasting/
 - [x] Training loop with early stopping (`src/train.py`)
 - [x] Evaluation metrics incl. QLIKE + comparison table (`src/evaluate.py`)
 - [x] Modeling notebook tying it all together (`notebooks/02_modeling.ipynb`)
-- [ ] Run the full pipeline on real EUR/USD data and fill in `reports/`
-- [ ] Optional: Transformer/attention variant for comparison
-- [ ] Optional: hyperparameter tuning (window size, hidden size, num layers)
-
-**All code has been smoke-tested end-to-end on synthetic data of the same
-shape — every module imports and runs correctly.** The only missing piece
-is real data, since `yfinance` cannot reach the internet from this sandbox.
 
 ## How to run
 
